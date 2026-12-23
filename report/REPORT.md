@@ -1,4 +1,5 @@
 # ICS 2175 – INTRODUCTION TO COMPUTER PROGRAMMING
+
 # LABORATORY 01 REPORT
 
 ## 1. Cover Information
@@ -12,8 +13,8 @@
 - **Variant ID:** V19
 - **Input Values:** 3 and 7
 - **Operation:** Multiplication
-- **Expected Result:** 21
-- **Date:** [Enter actual date of completion]
+- **Expected Result:** 21 hours
+- **Date:** 22 December 2026
 
 ## 2. Objectives
 
@@ -30,34 +31,28 @@ The objectives of this laboratory were:
 
 ## 3. Software and Hardware Environment
 
-- **Operating System:** Windows 11 with Ubuntu on WSL for terminal-based Git and testing operations.
-- **IDE:** Code::Blocks 25.03.
-- **Compiler:** GNU GCC (MinGW toolchain). Exact version: [Verify installed version].
-- **Programming Language:** C.
-- **Version Control:** Git.
-- **Remote Repository:** GitHub.
-- **Hardware:** [Enter laptop model and RAM capacity].
-## 3. Software and Hardware Environment
+The following software and hardware resources were used during the laboratory:
 
 - **Operating System:** Windows 11.
 - **Terminal Environment:** Ubuntu running through Windows Subsystem for Linux (WSL).
 - **IDE:** Code::Blocks 25.03.
-- **Compiler:** GNU GCC (MinGW toolchain).
+- **Compiler:** GNU GCC 15.2.0 (Ubuntu 15.2.0-16ubuntu1).
 - **Programming Language:** C.
 - **Version Control:** Git.
 - **Remote Repository:** GitHub.
 - **Hardware:** Laptop computer with 8 GB RAM.
+
 ## 4. Code::Blocks Installation and Configuration
 
-Code::Blocks was used as the integrated development environment for writing and managing the C programs.
+Code::Blocks was used as the integrated development environment (IDE) for writing and managing the C programs.
 
-The GNU GCC compiler was configured as the compiler toolchain. This enabled the programs to be compiled and executed.
+The GNU GCC compiler was used to compile and test the C source files. The Ubuntu terminal environment was accessed through Windows Subsystem for Linux (WSL).
 
 The following activities were performed:
 
 1. Installed and opened Code::Blocks.
 2. Checked the IDE installation and version.
-3. Configured the GNU GCC compiler.
+3. Configured the programming environment.
 4. Created and opened the Laboratory 01 project.
 5. Created the source files for the three exercises.
 6. Compiled and executed the programs.
@@ -69,7 +64,7 @@ The following activities were performed:
 
 Exercise 1 involved writing a simple C program to display a greeting and introduce the student.
 
-### Source code
+### Source Code
 
 ```c
 #include <stdio.h>
@@ -102,11 +97,11 @@ int main(void)
 
 The laboratory introduced the fundamental structure of a C program.
 
-### Preprocessor directive
+### Preprocessor Directive
 
 `#include <stdio.h>` includes the standard input/output library, allowing the program to use functions such as `printf()`.
 
-### Main function
+### Main Function
 
 `int main(void)` defines the main function, where program execution begins.
 
@@ -118,7 +113,7 @@ Statements are instructions executed by the program. Most C statements end with 
 
 Opening and closing braces `{ }` identify the beginning and end of a function or block of code.
 
-### Return statement
+### Return Statement
 
 `return 0;` indicates that the program has completed successfully.
 
@@ -135,16 +130,16 @@ double landArea = 12.75;
 char grade = 'A';
 ```
 
-### Explanation of data types
+### Explanation of Data Types
 
 - **int:** Stores whole numbers, such as the number of students.
 - **float:** Stores decimal numbers, such as temperature.
 - **double:** Stores decimal numbers with greater precision.
 - **char:** Stores a single character, such as a grade.
 
-### Format specifiers
+### Format Specifiers
 
-| Format specifier | Purpose |
+| Format Specifier | Purpose |
 |---|---|
 | `%d` | Displays an integer |
 | `%f` | Displays a floating-point number |
@@ -163,16 +158,16 @@ The program used `printf()` to display each variable with an appropriate format 
 
 Exercise 3 involved implementing the assigned V19 scenario.
 
-### Assigned scenario
+### Assigned Scenario
 
 - **Variant ID:** V19
 - **Scenario:** Study Hours
-- **Input value 1:** 3 study hours per day
-- **Input value 2:** 7 days
+- **Input Value 1:** 3 study hours per day
+- **Input Value 2:** 7 days
 - **Operation:** Multiplication
-- **Required output label:** Total study hours
+- **Required Output Label:** Total study hours
 
-### Source code
+### Source Code
 
 ```c
 #include <stdio.h>
@@ -203,6 +198,8 @@ int main(void)
 
 ### Calculation
 
+Total Study Hours = Study Hours Per Day × Number of Days
+
 \[
 \text{Total Study Hours} = 3 \times 7
 \]
@@ -227,21 +224,25 @@ The three C programs were compiled and tested to confirm that they produced the 
 
 The GNU GCC compiler was used to check the source files.
 
-The compilation process used the following warning options:
+The compilation process used the following C compiler options:
 
 ```bash
 gcc -std=c11 -Wall -Wextra -pedantic
 ```
 
+These options specify the C11 standard and enable additional compiler warnings to help identify possible programming errors.
+
 The programs were tested individually.
 
-### Testing summary
+### Testing Summary
 
-| Exercise | Expected result |
+| Exercise | Expected Result |
 |---|---|
 | Exercise 1 | Displays the Hello Kioto greeting and student introduction |
 | Exercise 2 | Displays the four variable values |
 | Exercise 3 | Calculates and displays 21 total study hours |
+
+### Automated Testing
 
 Automated tests were prepared using Python's `unittest` framework.
 
@@ -251,9 +252,16 @@ Automated tests were prepared using Python's `unittest` framework.
 python3 -m unittest discover -s tests -v
 ```
 
-**Test result:** [Insert the final verified test count and result.]
+**Verified test result:**
 
-During the laboratory, programming and environment issues were investigated and corrected. These included completing the starter code, configuring the compiler environment and correcting the assigned scenario implementation.
+- Total tests run: 13
+- Tests passed: 13
+- Tests failed: 0
+- Overall result: OK
+
+All 13 automated tests passed successfully.
+
+During the laboratory, programming and environment issues were investigated and corrected. These included completing the starter code, configuring the programming environment and correcting the assigned scenario implementation.
 
 ## 10. GitHub Workflow
 
@@ -269,24 +277,27 @@ The following workflow was followed:
 6. Organised screenshots and supporting evidence.
 7. Committed changes to the local repository.
 8. Pushed the submission branch to GitHub.
-9. Prepared a pull request for lecturer review.
+9. Submitted a pull request for lecturer review.
 
-### Repository information
+### Repository Information
 
 - **GitHub Username:** kamanthekalekye-a11y
 - **Repository:** https://github.com/kamanthekalekye-a11y/kioto-ics2175-c-lab01
 - **Submission Branch:** `student/ENB211-0020/2025/lab01`
 - **Base Repository:** `Kiotolabs/kioto-ics2175-c-lab01`
 - **Base Branch:** `main`
-- **Pull Request:** [Insert the actual pull-request URL]
+- **Pull Request Number:** #39
+- **Pull Request URL:** https://github.com/Kiotolabs/kioto-ics2175-c-lab01/pull/39
 
 The Git author identity was configured using my full name and university email address.
+
+The pull request was submitted to the lecturer's repository for review.
 
 **Evidence:**
 - `09_github_fork.png`
 - `10_github_branch.png`
 - `11_github_pull_request.png`
-- [Add GitHub commits screenshot.]
+- `12_github_commit_summary.png`
 
 ## 11. Screenshots
 
@@ -305,7 +316,8 @@ The following screenshots provide evidence of the laboratory activities:
 | `09_github_fork.png` | GitHub fork |
 | `10_github_branch.png` | GitHub submission branch |
 | `11_github_pull_request.png` | GitHub pull request |
-| 
+| `12_github_commit_summary.png` | GitHub commit history |
+
 All screenshot files are stored in the `report/screenshots/` directory.
 
 ## 12. Individual Reflection
@@ -324,7 +336,7 @@ In future practical assignments, I will organise my files earlier, use meaningfu
 
 ## 13. Conclusion
 
-The objectives of ICS 2175 Laboratory 01 were addressed through the implementation of three C programming exercises.
+The objectives of ICS 2175 Laboratory 01 were achieved through the implementation and testing of three C programming exercises.
 
 The laboratory provided practical knowledge of C program structure, output statements, variables, data types and arithmetic operations.
 
